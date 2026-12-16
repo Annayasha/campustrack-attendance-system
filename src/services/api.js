@@ -1,6 +1,6 @@
 
-const API_URL = "http://localhost:3001";
-
+const API_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:3001";
 const handleResponse = async (response) => {
   if (!response.ok) {
     throw new Error(
